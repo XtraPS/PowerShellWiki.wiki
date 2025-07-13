@@ -3,7 +3,7 @@
 Welcome to the project sidebar! Use the collapsible sections below to quickly navigate key areas of the project.
 
 <details>
-<summary>🚀 Getting Started</summary>
+<summary>⚙️ Getting Started</summary>
 
 - **Installation**
   - Step 1: Clone the repository
@@ -19,7 +19,7 @@ Welcome to the project sidebar! Use the collapsible sections below to quickly na
 <summary>📁 Parameters</summary>
 
 - **Parameters** - Parameters  
-- **/Parameter Sets** - Parameter Sets
+- [Parameter Sets](Parameter-Sets)
 
 </details>
 
@@ -45,6 +45,8 @@ Welcome to the project sidebar! Use the collapsible sections below to quickly na
   - Reach out to @maintainer
 
 </details>
+📊
+📌 Pushpin
 
 ---
 *Tip: Use the arrow next to each section to expand/collapse content!*
