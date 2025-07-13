@@ -14,17 +14,32 @@ PowerShell cmdlets, scripts, and functions use parameters to accept input and mo
 
 | Type               | Example Usage                  | Description                                      |
 |--------------------|-------------------------------|--------------------------------------------------|
-| **String**         | `-Name "value"`               | Text input                                       |
 | **Int**            | `-Count 5`                    | Integer input                                    |
-| **Switch**         | `-Force`                      | Boolean flag; present = `$true`, absent = `$false` |
-| **Array**          | `-ComputerName "A","B"`       | Multiple values                                  |
-| **Credential**     | `-Credential (Get-Credential)`| User credentials                                 |
-| **Path**           | `-Path "C:\file.txt"`         | File or directory path                           |
+| **String**         | `-Name "value"`               | Text input                                       |
+| **Array**          | `-ComputerName "A","B"`       | String[]                                         |
+| **Switch**         | `-Force`                      | present = `$true`, absent = `$false`             |
+| **PSCredential**   | `-Credential (Get-Credential)`| User credentials                                 |
+| **PSObject**       | `-InputObject (Get-Service)`  | Used to accept piped input                       |
 
 ## 3. Parameter Sets
 
 - Cmdlets can support multiple "parameter sets," each with a unique combination of parameters.
 - Only parameters from one set can be used at a time.
+- Example:
+ ```powershell
+  function Test-ParameterSets {
+       [CmdletBinding(DefaultParameterSetName = 'Set1')]
+       param(
+          [Parameter(ParameterSetName = 'Set1', Position 0)]
+          [String]$Var1
+          [Parameter(ParameterSetName = 'Set2', Position 0)]
+          [String]$Var2
+          
+          [String]$Var3  # Available to both Parameter Sets
+      )
+      "Using Parameter Set $($PSCmdlet.ParameterSetName)"
+  }
+  ```
 
 ## 4. Mandatory and Optional Parameters
 
