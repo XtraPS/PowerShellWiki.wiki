@@ -16,21 +16,10 @@ Welcome to the project sidebar! Use the collapsible sections below to quickly na
 </details>
 
 <details>
-<summary>📁 Project Structure</summary>
+<summary>📁 Parameters</summary>
 
-```
-/src
-  /components
-  /pages
-  /utils
-/public
-README.md
-package.json
-```
-
-- **src/components** - Reusable UI elements  
-- **src/pages** - Application routes  
-- **src/utils** - Helper functions
+- **Parameters** - Parameters  
+- **/Parameter Sets** - Parameter Sets
 
 </details>
 
