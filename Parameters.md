@@ -1,4 +1,4 @@
-# PowerShell Parameters Wiki
+# Parameters Wiki
 
 PowerShell cmdlets, scripts, and functions use parameters to accept input and modify behavior. This wiki provides an overview of PowerShell parameters, their types, syntax, and usage.
 
@@ -14,10 +14,10 @@ PowerShell cmdlets, scripts, and functions use parameters to accept input and mo
 
 | Type               | Example Usage                  | Description                                      |
 |--------------------|-------------------------------|--------------------------------------------------|
-| **String**         | `-Name "value"`               | Text input                                       |
 | **Int**            | `-Count 5`                    | Integer input                                    |
-| **Switch**         | `-Force`                      | present = `$true`, absent = `$false`             |
+| **String**         | `-Name "value"`               | Text input                                       |
 | **Array**          | `-ComputerName "A","B"`       | String[]                                         |
+| **Switch**         | `-Force`                      | present = `$true`, absent = `$false`             |
 | **PSCredential**   | `-Credential (Get-Credential)`| User credentials                                 |
 | **PSObject**       | `-InputObject (Get-Service)`  | Used to accept piped input                       |
 
