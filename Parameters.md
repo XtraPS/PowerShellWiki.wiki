@@ -10,7 +10,7 @@ PowerShell cmdlets, scripts, and functions use parameters to accept input and mo
   Get-Process -Name "notepad"
   ```
 
-## 2. Common Parameter Types
+## 2. Parameter Types
 
 | Type               | Example Usage                  | Description                                      |
 |--------------------|-------------------------------|--------------------------------------------------|
@@ -43,7 +43,7 @@ This unlocks the ability to use the common parameters below:
 - `-WarningAction`
 - `-WarningVariable`
 
-## 4. Mandatory and Optional Parameters
+## 4. Mandatory vs. Optional
 
 - Parameters can be required (`[Parameter(Mandatory)]`) or optional (default).
 - Setting (Mandatory=$true) can be done but isn't needed
@@ -58,7 +58,7 @@ This unlocks the ability to use the common parameters below:
   }
   ```
 
-## 5. Named vs. Positional Parameters
+## 5. Named vs. Positional
 
 - **Named:** Explicitly specify parameter name.
 - **Positional:** Omit the name if the position matches.
@@ -116,8 +116,8 @@ function Test-Validation {
         [ValidateRange(1, 100)]
         [int]$MaxEvents,
         
-        [ValidateScript({$_ -in Get-Content .\servers.txt})]
-        [ArgumentCompleter({Get-Content .\servers.txt})]
+        [ValidateScript({$_ -in Get-Content .\Computers.txt})]
+        [ArgumentCompleter({Get-Content .\Computers.txt})]
         [string]$ComputerName
     )
 }
